@@ -38,22 +38,22 @@ namespace WikiSearch {
 
         public override void PostSetupContent() {
             if(ModLoader.TryGetMod("ThoriumMod", out Mod thorium))
-                RegisterMod(thorium, "http://thoriummod.fandom.com/index.php?search=%s");
+                RegisterMod(thorium, "http://thoriummod.wiki.gg/index.php?search=%s");
             else
                 UnregisterMod("ThoriumMod");
 
             if(ModLoader.TryGetMod("CalamityMod", out Mod calamity))
-                RegisterMod(calamity, "http://calamitymod.fandom.com/index.php?search=%s");
+                RegisterMod(calamity, "http://calamitymod.wiki.gg/index.php?search=%s");
             else
                 UnregisterMod("CalamityMod");
 
             if(ModLoader.TryGetMod("SpiritMod", out Mod spirit))
-                RegisterMod(spirit, "http://spiritmod.fandom.com/index.php?search=%s");
+                RegisterMod(spirit, "http://spiritmod.wiki.gg/index.php?search=%s");
             else
                 UnregisterMod("SpiritMod");
 
             if(ModLoader.TryGetMod("Fargowiltas", out Mod fargo))
-                RegisterMod(fargo, "https://terrariamods.wiki.gg/index.php?search=Fargo%27s+Mod/%s");
+                RegisterMod(fargo, "https://fargosmods.wiki.gg/index.php?search=%s");
             else
                 UnregisterMod("Fargowiltas");
 
@@ -68,7 +68,7 @@ namespace WikiSearch {
                 UnregisterMod("MagicStorage");
 
             if(ModLoader.TryGetMod("StarsAbove", out Mod starsAbove))
-                RegisterMod(starsAbove, "https://terrariamods.wiki.gg/index.php?search=The+Stars+Above/%s");
+                RegisterMod(starsAbove, "https://starsabovemod.wiki.gg/index.php?search=%s");
             else
                 UnregisterMod("StarsAbove");
         }
