@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 
 namespace WikiSearch {
     public class WikiSearchPlayer : ModPlayer {
-        public const string TerrariaWiki = "http://terraria.fandom.com/index.php?search=%s";
+        public const string TerrariaWiki = "http://terraria.wiki.gg/index.php?search=%s";
 
         public override void ProcessTriggers(TriggersSet triggersSet) {
             if(WikiSearchSystem.WikiSearchKey != null &&
